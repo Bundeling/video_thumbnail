@@ -1,3 +1,6 @@
+## 0.7.4
+* Added Swift Package Manager support on iOS (libwebp is consumed via SDWebImage/libwebp-Xcode when building with SPM)
+
 ## 0.7.3
 * Relaxed the environment constraints for the plugin to support flutter v3.22.0
 
